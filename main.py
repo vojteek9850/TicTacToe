@@ -71,7 +71,7 @@ def main():
 
         if is_draw(board):
             print_board(board)
-            print("🤝 It's a draw!")
+            print("It's a draw!")
             break
 
         current_player = "O" if current_player == "X" else "X"
